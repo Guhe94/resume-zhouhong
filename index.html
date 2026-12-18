@@ -317,6 +317,35 @@
     letter-spacing: 1px;
   }
   footer .qr-hint { margin-top: 8px; color: var(--text-dim); }
+  footer .qr-box {
+    margin-top: 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+  }
+  footer .qr-box img {
+    width: 132px;
+    height: 132px;
+    border-radius: 10px;
+    border: 1px solid var(--border);
+    padding: 8px;
+    background: #fff;
+    box-shadow: var(--shadow);
+  }
+  footer .qr-box .site {
+    font-family: 'Noto Serif SC', serif;
+    color: var(--accent-deep);
+    font-size: 14.5px;
+    letter-spacing: 1px;
+    word-break: break-all;
+  }
+  footer .qr-box a {
+    color: var(--accent-deep);
+    text-decoration: none;
+    border-bottom: 1px solid var(--gold);
+  }
+  footer .qr-box a:hover { color: var(--gold); }
 
   /* 打印样式 */
   @media print {
@@ -583,6 +612,10 @@
   <div class="container">
     <p>周红 · 投资发展总监 / 政府关系</p>
     <p class="qr-hint">扫码或点击链接即可查看 · 期待与您交流</p>
+    <div class="qr-box">
+      <img src="resume_qr_zhouhong.png" alt="周红简历网站二维码">
+      <p class="site">网址：<a href="https://guhe94.github.io/resume-zhouhong/" target="_blank" rel="noopener">https://guhe94.github.io/resume-zhouhong/</a></p>
+    </div>
   </div>
 </footer>
 
